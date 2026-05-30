@@ -1,10 +1,3 @@
-// Classe fornecida pelo professor
-class Pessoa {
-    String nome;
-    int idade;
-    double peso, altura;
-}
-
 // ====================================================
 // QUESTÃO 1
 // ====================================================
@@ -101,10 +94,6 @@ public static void insertionSortPorNome(Pessoa[] v, int qtd) {
 
 // ====================================================
 // QUESTÃO 5
-// Enunciado: Recebe um vetor de Pessoas e a quantidade
-// cadastrada e retorna a media de idade de todas as
-// pessoas que possuem IMC acima de 25 (Sobrepeso).
-// Retorna -1 se nenhuma pessoa tiver Sobrepeso.
 // ====================================================
 
 public static double mediaidadeSobrepeso(Pessoa[] v, int qtd) {
